@@ -1,4 +1,4 @@
-# Dungeon Tycoon (working title)
+# Overdelve
 
 An offline, desktop-first idle tycoon game with roguelite runs. The player runs an adventuring business: adventurers clear dungeons, and heroes run the operation.
 

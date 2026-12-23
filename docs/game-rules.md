@@ -1,4 +1,4 @@
-# Game rules v1
+# Overdelve: game rules v1
 
 Terms are defined in `GLOSSARY.md`. Tuned numbers live in `balance/economy.json`; numbers marked *untested* are starting proposals the simulation does not cover.
 
@@ -112,4 +112,4 @@ Nothing is sold for real money in v1. The Renown Tree covers income, keeping Ste
 ## 10. Still open
 
 Content: the 20 Heroes and their abilities, the Boon and Tag list, Renown Tree nodes, equipment list, milestone rewards, Gem amounts, Steward prices.
-Theme: names for Elements, Planets, currencies and the game.
+Theme: names for Elements, Planets and currencies.

@@ -1,4 +1,4 @@
-# Agent rules
+# Overdelve: agent rules
 
 Offline idle tycoon with roguelite Runs. Desktop first, Godot 4.8 with C#. The repo holds the design and an economy simulation; the C# projects do not exist yet.
 
