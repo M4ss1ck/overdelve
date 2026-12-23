@@ -5,7 +5,7 @@ Offline idle tycoon with roguelite Runs. Desktop first, Godot 4.8 with C#. The r
 ## Read before working
 
 - `GLOSSARY.md`: before naming anything. Use its terms in code, UI text and docs, and add a term there before using a new one.
-- `docs/plans/game-rules.md`: before changing or implementing any mechanic. It is local and git-ignored; if it is missing, ask for it.
+- `docs/game-rules.md`: before changing or implementing any mechanic. Update it in the same change as the mechanic.
 - `docs/adr/`: before changing architecture, number storage, Run structure or Ranks.
 
 ## Architecture
