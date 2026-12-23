@@ -1,0 +1,92 @@
+{
+  "station": {
+    "level_cap": 200,
+    "boon_every": 50,
+    "cost_growth": 1.08,
+    "output_growth": 1.01,
+    "boon_output": 2.0,
+    "capstone_output": 3.0
+  },
+  "floor": {
+    "cost_growth": 1.36,
+    "output_growth": 1.3,
+    "open_cost_levels": 10,
+    "base_payback_s": 16
+  },
+  "lane": {
+    "capacity_share": 1.5,
+    "cost_share": 1.0
+  },
+  "dungeon": {
+    "per_planet": 5,
+    "cost_scale": 1000,
+    "hardness_growth": 3,
+    "unlock_cost_levels": 50
+  },
+  "planet": {
+    "cost_scale": 1000,
+    "hardness": [
+      1,
+      59.9,
+      884.0,
+      3730.0,
+      9630.0,
+      15800.0,
+      36300.0,
+      66500.0,
+      127000.0,
+      207000.0
+    ]
+  },
+  "depths": [
+    20,
+    50,
+    100
+  ],
+  "depth_100_rank": 5,
+  "seal_minutes": [
+    2,
+    10,
+    30,
+    60,
+    120,
+    180,
+    240,
+    360,
+    480
+  ],
+  "rank": {
+    "income": 2.0,
+    "boss_growth": 3.0,
+    "ceiling_by_depth": [
+      2,
+      5,
+      10
+    ]
+  },
+  "boss": {
+    "seconds": 60,
+    "first_level_target": 60
+  },
+  "renown": {
+    "per_run": 10,
+    "per_planet_growth": 1.6,
+    "per_rank_growth": 1.25,
+    "income_per_point": 0.01
+  },
+  "heroes": {
+    "assumed_bonus": [
+      1.2,
+      1.4,
+      1.6,
+      1.8,
+      2.0,
+      2.2,
+      2.4,
+      2.6,
+      2.8,
+      3.0
+    ]
+  },
+  "offline_cap_hours": 8
+}
