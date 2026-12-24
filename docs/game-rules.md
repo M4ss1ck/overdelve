@@ -6,14 +6,15 @@ Terms are defined in `GLOSSARY.md`. Tuned numbers live in `balance/economy.json`
 
 ## 1. Production
 
-- Adventurers gather Loot on each Floor, the Caravan hauls it, the Guild Hall sells it for Planet Gold. Dungeon income is the smallest of the three rates, times that Dungeon's Rank bonus and the Renown bonus.
-- Opening a Floor also raises the base capacity (and level price) of the Caravan and Guild Hall, so 200 levels are enough at any Depth.
+- Adventurers fight Monsters for Loot on each Floor, the Porters' Lodge collects it, the Trading House sells it for Planet Gold. Dungeon income is the smallest of the three rates, times that Dungeon's Rank bonus and the Renown bonus.
+- Fights with Monsters are visual: they show a Floor's output and cannot be lost. Only the Boss fight has rules (section 3).
+- Opening a Floor also raises the base capacity (and level price) of the Porters' Lodge and Trading House, so 200 levels are enough at any Depth.
 - A Station works by itself when it has a Steward or a Hero. Otherwise the player taps it.
 - Every unlocked Dungeon runs at the same time.
 
 ## 2. Levels
 
-- Stations go from level 1 to 200. Every level raises output by at least 1.5%, shown on the button before buying. Behind that number, a level improves one of: speed, carrying capacity, number of Adventurers.
+- Stations go from level 1 to 200. Every level raises output by at least 1.5%, shown on the button before buying. Behind that number, a level improves one of: speed, capacity, number of workers (Adventurers, Porters or Merchants).
 - Levels 50, 100 and 150 each give a Boon. Level 200 gives the Capstone.
 - Buy sizes: x1, x10, to next Boon, max.
 
@@ -62,8 +63,8 @@ A 20-Floor Run contains 88 picks, a 50-Floor Run 208, a 100-Floor Run 408.
 | Type | Deployed to | Covers |
 |---|---|---|
 | Combatant | one Floor | fighting: that Floor's output, Boss damage |
-| Support | one Dungeon | Floors and Caravan |
-| Administrator | one Guild Hall or one Planet | sales, prices, automation |
+| Support | one Dungeon | Floors and Porters' Lodge |
+| Administrator | one Trading House or one Planet | sales, prices, automation |
 
 - Every ability declares its Reach. A Combatant's triggered ability always covers its own Floor; passives may cover specific Floors, the Block or the Dungeon.
 - Only Combatants deployed in a Dungeon fight its Boss.
@@ -92,7 +93,7 @@ Ten Chests without Epic or better make the next one Epic or better (*untested*).
 
 | Currency | Earned | Spent |
 |---|---|---|
-| Planet Gold (10 kinds) | Guild Halls of that Planet | levels, Floors, Seals, Stewards, Dungeons |
+| Planet Gold (10 kinds) | Trading Houses of that Planet | levels, Floors, Seals, Stewards, Dungeons |
 | Renown | ending Runs | Renown Tree |
 | Gems | milestones | Boon rerolls, finishing Seals, boosts |
 
