@@ -1,6 +1,6 @@
 # Overdelve
 
-An offline, desktop-first idle tycoon game with roguelite runs. The player runs an adventuring business: adventurers clear dungeons, and heroes run the operation.
+An offline, desktop-first idle tycoon game with roguelite runs. The player runs an adventuring guild: adventurers clear dungeons, and heroes run the operation.
 
 ## Language
 
@@ -17,31 +17,47 @@ _Avoid_: Size, tier
 ### Production
 
 **Dungeon**:
-A self-contained business with its own Floors, one Caravan and one Guild Hall.
+A self-contained business with its own Floors, one Porters' Lodge and one Trading House.
 _Avoid_: Mine, level, stage
 
 **Floor**:
-One layer of a Dungeon where Adventurers gather Loot.
+One layer of a Dungeon where Adventurers fight Monsters for Loot.
 _Avoid_: Shaft, level, room
 
-**Caravan**:
-The single carrier that hauls Loot from every Floor of a Dungeon to its Guild Hall.
-_Avoid_: Elevator, lift, cart
+**Porters' Lodge**:
+The building whose Porters collect Loot from every Floor of a Dungeon and bring it to its Trading House.
+_Avoid_: Caravan, elevator, lift, hoist
 
-**Guild Hall**:
-The place in a Dungeon where hauled Loot is sold for Planet Gold.
-_Avoid_: Warehouse, shop, market
+**Porter**:
+A nameless worker of a Porters' Lodge who goes from Floor to Floor collecting Loot.
+_Avoid_: Collector, hauler, courier
+
+**Trading House**:
+The building in a Dungeon where collected Loot is sold for Planet Gold.
+_Avoid_: Guild Hall, warehouse, shop, market
+
+**Merchant**:
+A nameless worker of a Trading House who sells Loot.
+_Avoid_: Trader, seller
+
+**Guild**:
+The player's whole business, across every Planet. It is not a Station.
+_Avoid_: Company, Guild Hall
 
 **Station**:
-Any Floor, Caravan or Guild Hall: a thing that can be levelled, from 1 to 200.
+Any Floor, Porters' Lodge or Trading House: a thing that can be levelled, from 1 to 200.
 _Avoid_: Building, facility, unit
 
 **Bottleneck**:
 The Station whose throughput currently limits a Dungeon's income.
 
 **Adventurer**:
-A nameless worker who gathers Loot on a Floor. Adventurers have no Element.
+A nameless worker who fights Monsters on a Floor for their Loot. Adventurers have no Element.
 _Avoid_: Miner, unit, hero
+
+**Monster**:
+What Adventurers fight on a Floor. Monsters show a Floor's output and have no rules of their own; a Boss is not a Monster.
+_Avoid_: Enemy, mob, creature
 
 **Steward**:
 A nameless hire that keeps one Station working without the player.
@@ -55,10 +71,10 @@ _Avoid_: Manager, administrator, adventurer
 A Hero type stationed on one Floor, who also fights that Dungeon's Boss. Their triggered ability affects that Floor; their passives have their own Reach.
 
 **Support**:
-A Hero type deployed to a Dungeon, boosting its Floors and Caravan.
+A Hero type deployed to a Dungeon, boosting its Floors and Porters' Lodge.
 
 **Administrator**:
-A Hero type deployed to a Guild Hall or a Planet, improving sales, costs and automation.
+A Hero type deployed to a Trading House or a Planet, improving sales, costs and automation.
 _Avoid_: Manager, steward
 
 **Star**:
@@ -77,7 +93,7 @@ Ten consecutive Floors between two Seals, sharing one Weakness.
 _Avoid_: Wing, zone, section
 
 **Loot**:
-What Adventurers gather. It has no use until the Guild Hall sells it.
+What Monsters drop and Adventurers gather. It has no use until the Trading House sells it.
 _Avoid_: Ore, resource, drops
 
 ### Pairings and equipment
@@ -155,7 +171,7 @@ The permanent currency paid when a Run ends, spent on the Renown Tree.
 _Avoid_: Prestige points, XP
 
 **Renown Tree**:
-The set of permanent improvements to the player's whole business.
+The set of permanent improvements to the whole Guild.
 _Avoid_: Skill tree, research
 
 **Gem**:

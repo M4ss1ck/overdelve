@@ -3,7 +3,7 @@
     python3 tools/economy_sim.py             report pacing, exit 1 if a target is missed
     python3 tools/economy_sim.py --tune      re-fit planet hardness to the targets
     python3 tools/economy_sim.py --heroes 2  scale the assumed Hero bonus (sensitivity)
-    python3 tools/economy_sim.py --rush 10   keep Caravan and Guild Hall 10x ahead (exploit check)
+    python3 tools/economy_sim.py --rush 10   keep Porters' Lodge and Trading House 10x ahead (exploit check)
 
 Model limits: Boons give their average value, Tags, Gems and Equipment are not simulated,
 older Planets are levelled by Standing Orders during check-ins,
